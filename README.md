@@ -11,6 +11,16 @@ Currently Senior Software Engineer at [biomodal](https://biomodal.com/), I help 
 - **Makefiles:** One-stop shop for everyone. Documentation you can execute. Just make and it happens.
 - **CI/CD & IaC:** Repeatable, auditable, idiot-proof deployments. Automate the mundane away. I trust myself to click one button reliably; anything beyond that belongs in automation.
 
+## Tech Stack
+
+- **Languages & Scripting:** Go · Python · Bash · SQL · LaTeX
+- **Infrastructure & Cloud:** GCP · Terraform · Docker · OpenStack · Puppet · Linux/CentOS · Apache
+- **Web & APIs:** Flask · gunicorn · Plotly/Dash
+- **CI/CD & Dev Tooling:** GitHub Actions · Jenkins · Makefiles · pre-commit · git
+- **Data & Pipelines:** PostgreSQL · SQLite · dagster · dbt · Nextflow · Apache Superset · RabbitMQ
+
+I'm also familiar with: AWS · TypeScript · Angular · React · Redis · Kafka · Airflow · ELK Stack
+
 ## How I work best
 
 Give me a problem and why it matters, then trust me to design and build a solution. I thrive with:
