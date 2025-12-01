@@ -1,11 +1,11 @@
 # Hey, I'm Étienne! 👋
 
 I'm an individual contributor who loves code, science, and people.
-Currently Senior Software Engineer at [biomodal](https://biomodal.com/), I help fight cancer by building backend systems that simply work and automating both complex and mundane tasks away.
+Currently Senior Software Engineer at [biomodal](https://biomodal.com/), I build backend systems that simply work and automate away both complex and mundane tasks to help cancer research.
 
 ## What I like
 
-- **KISS:** Programming pragmatically. Simple code is easy to understand, debug, and change. Simplistic or clever code just makes everyone's life harder.
+- **KISS:** Programming pragmatically. Simple code is easy to change. Clever code is a future headache.
 - **Go:** Programming to an interface. Explicit error handling. Tabs for indentation.
 - **Python:** Code you can read. An open-source library for everything. Astral's new tools.
 - **Makefiles:** One-stop shop for everyone. Documentation you can execute. Just make and it happens.
@@ -23,19 +23,15 @@ I'm also familiar with: AWS · TypeScript · Angular · React · Redis · Kafka 
 
 ## How I work best
 
-Give me a problem and why it matters, then trust me to design and build a solution. I thrive with:
+Give me a problem and why it matters, then trust me to design and build a solution you can count on. I thrive with:
 
-- **Autonomy:** minimal micromanagement, freedom to make technical decisions
-- **Talented colleagues:** nice humans to collaborate and grow alongside
+- **Autonomy:** empowered to make decisions and take ownership
+- **Talented colleagues:** nice humans to collaborate and grow alongside with, drama-free
 - **Deep work time:** flow state over meeting marathons
 - **Modern tooling:** proper CI/CD, ability to self-serve and unblock myself
-- **Sustainable pace:** I'll put in extra hours when it matters, but I take the time to go fast
+- **Sustainable pace:** I’ll put in extra hours when it matters, without sacrificing long-term focus
 
-This setup lets me do what I do best: take ownership from start to finish, deliver quality in time, and stay productive in the long run.
-
-I'm dependable, learn quickly, and don't create drama.
-
-(What drains me? Meetings that should've been an email, red tape, and clickops.)
+What drains me? Meetings that should've been an email, red tape, and clickops.
 
 ## Beyond the terminal
 
